@@ -10,13 +10,13 @@
     "react",
     "ai"
   ],
-  "homepage": "https://github.com/Bumbilo/portfolio-profile#readme",
+  "homepage": "https://github.com/dmytro-holiak/portfolio-profile#readme",
   "bugs": {
-    "url": "https://github.com/Bumbilo/portfolio-profile/issues"
+    "url": "https://github.com/dmytro-holiak/portfolio-profile/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Bumbilo/portfolio-profile.git"
+    "url": "git+https://github.com/dmytro-holiak/portfolio-profile.git"
   },
   "license": "MIT",
   "author": "Dmytro Holiak",
