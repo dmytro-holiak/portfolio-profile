@@ -3,30 +3,34 @@
   "version": "1.0.0",
   "description": "Personal portfolio and engineering blog built with Next.js, featuring projects, architecture notes, and an integrated AI assistant.",
   "keywords": [
-    "[\"portfolio\"",
-    "\"blog\"",
-    "\"nextjs\"",
-    "\"typescript\"",
-    "\"react\"",
-    "\"ai\"]"
+    "portfolio",
+    "blog",
+    "nextjs",
+    "typescript",
+    "react",
+    "ai"
   ],
-  "homepage": "https://github.com/Bumbilo/portfolio-profile#readme",
+  "homepage": "https://github.com/dmytro-holiak/portfolio-profile#readme",
   "bugs": {
-    "url": "https://github.com/Bumbilo/portfolio-profile/issues"
+    "url": "https://github.com/dmytro-holiak/portfolio-profile/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Bumbilo/portfolio-profile.git"
+    "url": "git+https://github.com/dmytro-holiak/portfolio-profile.git"
   },
   "license": "MIT",
   "author": "Dmytro Holiak",
   "type": "module",
-  "main": "index.js",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "check": "npm run typecheck && npm run lint && npm run format:check"
   },
   "dependencies": {
     "next": "^16.5.1",
@@ -38,8 +42,13 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "eslint-config-prettier": "^10.2.0",
     "postcss": "^8.5.35",
+    "prettier": "3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2"
+    "typescript": "6.0.3"
   }
 }
