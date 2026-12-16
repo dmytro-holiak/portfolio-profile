@@ -1,20 +1,3 @@
-# Твоє перше завдання — створити workflow, який:
-# - Має назву CI.
-# - Запускається при Pull Request у main.
-# - Містить один job.
-# - Виконується на Ubuntu.
-# - Виводить у термінал
-# Поки цього достатньо.
-# Підказка щодо структури YAML
-# Ключ	За що відповідає
-# name	Назва workflow
-# on	Подія запуску
-# jobs	Набір завдань
-# runs-on	Середовище виконання
-# steps	Послідовність кроків
-# run	Виконання shell-команди
-# Зверни особливу увагу на вкладеність і відступи в YAML.
-
 name: 'CI'
 on:
   pull_request:
@@ -25,4 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Log action
-        run: echo Hello from GitHub Actions!
+        run: ls -la
+      - uses: actions/checkout@v7
+      - name: List files before checkout
+        run: ls -la
