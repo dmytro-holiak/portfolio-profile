@@ -18,11 +18,11 @@
 name: 'CI'
 on:
   pull_request:
-    types: [opened, push]
     branches:
       - main
 jobs:
-  runs-on: ubuntu-latest
-  steps:
-    - name: My test job
-      run: echo Hello from GitHub Actions!.
+  log_action_event:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Log action
+        run: echo Hello from GitHub Actions!
