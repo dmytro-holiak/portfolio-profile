@@ -11,4 +11,4 @@ jobs:
         run: ls -la
       - uses: actions/checkout@v7
       - name: List files before checkout
-        run: ls -la
+        run: node -v
