@@ -4,11 +4,15 @@ on:
     branches:
       - main
 jobs:
-  log_action_event:
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Log action
-        run: ls -la
       - uses: actions/checkout@v7
-      - name: List files before checkout
-        run: node -v
+        name: Checkout repository
+
+      - uses: actions/setup-node@v7
+        name: Setup node version
+        with:
+          node-version: '24.x'
+          cache: 'npm'
+        -run: node -v
