@@ -1,3 +1,1 @@
-# portfolio-profile
-
-portfolio
+# portfolio-profile [![.github/workflows/ci.yml](https://github.com/dmytro-holiak/portfolio-profile/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/dmytro-holiak/portfolio-profile/actions/workflows/ci.yml)
